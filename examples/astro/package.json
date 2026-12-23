@@ -1,0 +1,21 @@
+{
+  "name": "orbital-example-astro",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview"
+  },
+  "dependencies": {
+    "@orbital-lab/react": "^0.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@astrojs/react": "^7.1.11",
+    "astro": "^7.5.3"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3"
+  }
+}

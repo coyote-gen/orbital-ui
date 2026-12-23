@@ -1,0 +1,17 @@
+---
+import "../styles.css";
+import { Team } from "../team";
+---
+
+<!doctype html>
+<html lang="en" data-orbital-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Team</title>
+  </head>
+  <body>
+    <!-- Without client:load the page is plain HTML and the dialog does not open. -->
+    <Team client:load />
+  </body>
+</html>

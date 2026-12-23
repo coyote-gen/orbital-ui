@@ -1,0 +1,46 @@
+@import "@orbital-lab/react/styles.css";
+
+body {
+  margin: 0;
+  background: var(--orbital-color-background);
+  color: var(--orbital-color-foreground);
+  font-family: var(--orbital-font-sans);
+}
+
+.team {
+  max-width: 32rem;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+
+.members {
+  margin: 0 0 1.5rem;
+  padding: 0;
+  list-style: none;
+}
+
+.members li {
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  padding: 0.75rem 0;
+  border-bottom: 1px solid var(--orbital-color-border);
+  font-size: 0.875rem;
+}
+
+.members span:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+
+.actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+
+.members span:first-child {
+  width: 4rem;
+  color: var(--orbital-color-muted-foreground);
+}

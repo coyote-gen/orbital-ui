@@ -32,7 +32,7 @@ The screens are yours to edit. They use sample data, and most take callbacks suc
 
 ## Add ORBITAL to an existing project
 
-ORBITAL needs React 18 or 19 and has been built with Next.js, React Router, Astro, and Vite.
+ORBITAL needs React 18 or 19. The [examples](examples) show it in React Router, TanStack Start, Astro, and Vite.
 
 ```bash
 npm install @orbital-lab/react
@@ -69,6 +69,15 @@ The command line tool does the same setup, including Tailwind CSS, and can add s
 npx @orbital-lab/cli init
 npx @orbital-lab/cli add dashboard
 ```
+
+## Other frameworks and plain JavaScript
+
+[`examples`](examples) holds the same small page in seven setups:
+
+- **TypeScript:** [React Router](examples/react-router), [TanStack Start](examples/tanstack-start), [Astro](examples/astro)
+- **JavaScript:** [React with Vite](examples/vite-javascript), [Vue](examples/vue), [Svelte](examples/svelte), and [one HTML file without a build](examples/html)
+
+Copy one with `npx degit coyote-gen/orbital-ui/examples/vue my-app`. In Vue and Svelte the components still run on React, through a small adapter that is part of the example. If you started from the template, you can delete the `examples` folder.
 
 ## Change the design
 

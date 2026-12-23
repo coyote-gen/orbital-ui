@@ -1,0 +1,26 @@
+{
+  "name": "orbital-example-tanstack-start",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc"
+  },
+  "dependencies": {
+    "@orbital-lab/react": "^0.1.0",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "@tanstack/react-router": "^1.171.0",
+    "@tanstack/react-start": "^1.170.1"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.7",
+    "@types/react-dom": "^19.2.3",
+    "typescript": "^5.9.3",
+    "@types/node": "^24.10.1",
+    "@vitejs/plugin-react": "^6.4.0",
+    "vite": "^8.4.5"
+  }
+}

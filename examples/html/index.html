@@ -1,0 +1,160 @@
+<!doctype html>
+<html lang="en" data-orbital-theme="light">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width" />
+    <title>Team</title>
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/combine/npm/@orbital-lab/themes@0.1.0/dist/themes.css,npm/@orbital-lab/motion@0.1.0/dist/motion.css,npm/@orbital-lab/react@0.1.0/dist/styles.css"
+    />
+    <style>
+      body {
+        margin: 0;
+        background: var(--orbital-color-background);
+        color: var(--orbital-color-foreground);
+        font-family: var(--orbital-font-sans);
+      }
+
+      .team {
+        max-width: 32rem;
+        margin: 0 auto;
+        padding: 4rem 1.25rem;
+      }
+
+      .members {
+        margin: 0 0 1.5rem;
+        padding: 0;
+        list-style: none;
+      }
+
+      .members li {
+        display: flex;
+        align-items: center;
+        gap: 0.75rem;
+        padding: 0.75rem 0;
+        border-bottom: 1px solid var(--orbital-color-border);
+        font-size: 0.875rem;
+      }
+
+      .members span:nth-child(2) {
+        flex: 1;
+        min-width: 0;
+        overflow-wrap: anywhere;
+      }
+
+      .actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 0.5rem;
+      }
+    </style>
+    <script type="importmap">
+      {
+        "imports": {
+          "react": "https://esm.sh/react@19.3.1",
+          "react/jsx-runtime": "https://esm.sh/react@19.3.1/jsx-runtime",
+          "react-dom": "https://esm.sh/react-dom@19.3.1?external=react",
+          "react-dom/client": "https://esm.sh/react-dom@19.3.1/client?external=react",
+          "@orbital-lab/react": "https://esm.sh/@orbital-lab/react@0.1.0?external=react,react-dom",
+          "htm": "https://esm.sh/htm@3.1.1"
+        }
+      }
+    </script>
+  </head>
+  <body>
+    <div id="root"></div>
+
+    <!-- Your server can write this data into the page: PHP, Django, Rails, or anything else. -->
+    <script id="members" type="application/json">
+      [
+        { "email": "mina@northwind.com", "role": "Admin" },
+        { "email": "jonas@northwind.com", "role": "Editor" }
+      ]
+    </script>
+
+    <script type="module">
+      import { createElement, useState } from "react";
+      import { createRoot } from "react-dom/client";
+      import * as Orbital from "@orbital-lab/react";
+      import htm from "htm";
+
+      const html = htm.bind(createElement);
+      const { Badge, Button, Card, CardContent, CardDescription, CardHeader, CardTitle } = Orbital;
+      const { Dialog, DialogContent, DialogDescription, DialogFooter, DialogTitle, DialogTrigger } = Orbital;
+      const { Avatar, Form, FormField, FormSubmit, Input } = Orbital;
+      const { Select, SelectContent, SelectItem, SelectTrigger, SelectValue } = Orbital;
+
+      function InviteDialog({ onInvite }) {
+        const [open, setOpen] = useState(false);
+        const validate = ({ email }) => ({ email: /^\S+@\S+\.\S+$/.test(email) ? undefined : "Enter an email address." });
+        const submit = (values) => {
+          onInvite(values);
+          setOpen(false);
+        };
+        return html`
+          <${Dialog} open=${open} onOpenChange=${setOpen}>
+            <${DialogTrigger} asChild><${Button}>Invite<//><//>
+            <${DialogContent}>
+              <${DialogTitle}>Invite a teammate<//>
+              <${DialogDescription}>They can join as soon as they accept.<//>
+              <${Form} defaultValues=${{ email: "", role: "Editor" }} validate=${validate} onSubmit=${submit}>
+                <${FormField} name="email" label="Email" required><${Input} type="email" autoComplete="off" /><//>
+                <${FormField} name="role" label="Role" control="value">
+                  <${Select}>
+                    <${SelectTrigger}><${SelectValue} /><//>
+                    <${SelectContent}>
+                      <${SelectItem} value="Admin">Admin<//>
+                      <${SelectItem} value="Editor">Editor<//>
+                      <${SelectItem} value="Viewer">Viewer<//>
+                    <//>
+                  <//>
+                <//>
+                <${DialogFooter}><${FormSubmit}>Send invitation<//><//>
+              <//>
+            <//>
+          <//>
+        `;
+      }
+
+      function switchTheme() {
+        const root = document.documentElement;
+        root.dataset.orbitalTheme = root.dataset.orbitalTheme === "dark" ? "light" : "dark";
+      }
+
+      function Team({ people }) {
+        const [members, setMembers] = useState(people);
+        return html`
+          <main className="team">
+            <${Card}>
+              <${CardHeader}>
+                <${CardTitle} as="h1">Team<//>
+                <${CardDescription}>People who can open this workspace.<//>
+              <//>
+              <${CardContent}>
+                <ul className="members">
+                  ${members.map(
+                    ({ email, role }) => html`
+                      <li key=${email}>
+                        <${Avatar} size="sm" fallback=${email.slice(0, 2).toUpperCase()} alt="" />
+                        <span>${email}</span>
+                        <${Badge} variant="outline">${role}<//>
+                      </li>
+                    `,
+                  )}
+                </ul>
+                <div className="actions">
+                  <${InviteDialog} onInvite=${(invitation) => setMembers((current) => [...current, invitation])} />
+                  <${Button} variant="outline" onClick=${switchTheme}>Switch theme<//>
+                </div>
+              <//>
+            <//>
+          </main>
+        `;
+      }
+
+      const people = JSON.parse(document.getElementById("members").textContent);
+      createRoot(document.getElementById("root")).render(html`<${Team} people=${people} />`);
+    </script>
+  </body>
+</html>
