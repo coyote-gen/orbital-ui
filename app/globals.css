@@ -1,0 +1,87 @@
+@import "@orbital-ui/react/styles.css";
+@import "@orbital-ui/react/blocks.css";
+
+/* Change the look of every component here.
+:root {
+  --orbital-color-primary: #1d4ed8;
+  --orbital-radius-md: 0.25rem;
+}
+*/
+
+body {
+  margin: 0;
+  background: var(--orbital-color-background);
+  color: var(--orbital-color-foreground);
+  font-family: var(--orbital-font-sans);
+}
+
+.start {
+  max-width: 64rem;
+  margin: 0 auto;
+  padding: 4rem 1.25rem;
+}
+
+.start-header {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: start;
+  justify-content: space-between;
+  gap: 1rem;
+  margin-bottom: 2.5rem;
+}
+
+.start h1 {
+  margin: 0;
+  font-size: 2rem;
+  letter-spacing: -0.03em;
+}
+
+.start-header p {
+  max-width: 34rem;
+  margin: 0.5rem 0 0;
+  color: var(--orbital-color-muted-foreground);
+  line-height: 1.6;
+}
+
+.start code {
+  font-family: var(--orbital-font-mono);
+  font-size: 0.875em;
+}
+
+.screens {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(min(100%, 18rem), 1fr));
+  gap: 0.75rem;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.screens a {
+  display: block;
+  height: 100%;
+  box-sizing: border-box;
+  padding: 1.25rem;
+  border: 1px solid var(--orbital-color-border);
+  border-radius: var(--orbital-radius-lg);
+  color: inherit;
+  text-decoration: none;
+}
+
+.screens a:hover {
+  border-color: var(--orbital-color-border-strong);
+  background: var(--orbital-color-surface);
+}
+
+.screens a:focus-visible {
+  outline: 2px solid var(--orbital-color-foreground);
+  outline-offset: 2px;
+}
+
+.screens span {
+  display: block;
+  margin-top: 0.25rem;
+  color: var(--orbital-color-muted-foreground);
+  font-size: 0.875rem;
+  line-height: 1.5;
+}
