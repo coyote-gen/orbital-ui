@@ -31,7 +31,7 @@ import {
   Textarea,
   ToastProvider,
   useToast,
-} from "@orbital-ui/react";
+} from "@orbital-lab/react";
 
 const timeZones = [
   { value: "Asia/Seoul", label: "Seoul", description: "UTC+9", group: "Asia", keywords: ["서울", "Korea"] },

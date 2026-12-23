@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { EllipsisIcon } from "@orbital-ui/icons";
+import { EllipsisIcon } from "@orbital-lab/icons";
 import {
   AlertDialog,
   AlertDialogAction,
@@ -23,7 +23,7 @@ import {
   DropdownMenuItem,
   DropdownMenuTrigger,
   Textarea,
-} from "@orbital-ui/react";
+} from "@orbital-lab/react";
 
 export interface OrderEvent {
   title: string;

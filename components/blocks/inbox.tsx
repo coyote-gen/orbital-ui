@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { ChevronLeftIcon, SearchIcon } from "@orbital-ui/icons";
+import { ChevronLeftIcon, SearchIcon } from "@orbital-lab/icons";
 import {
   Avatar,
   Badge,
@@ -11,7 +11,7 @@ import {
   Textarea,
   ToggleGroup,
   ToggleGroupItem,
-} from "@orbital-ui/react";
+} from "@orbital-lab/react";
 
 export interface InboxMessage {
   from: "customer" | "team";

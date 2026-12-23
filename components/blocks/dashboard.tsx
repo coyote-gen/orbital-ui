@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { ActivityIcon, BoxIcon, HomeIcon, PlusIcon, SearchIcon, SettingsIcon, UsersIcon } from "@orbital-ui/icons";
+import { ActivityIcon, BoxIcon, HomeIcon, PlusIcon, SearchIcon, SettingsIcon, UsersIcon } from "@orbital-lab/icons";
 import {
   AreaChart,
   Avatar,
@@ -39,7 +39,7 @@ import {
   Sparkline,
   ToggleGroup,
   ToggleGroupItem,
-} from "@orbital-ui/react";
+} from "@orbital-lab/react";
 
 const navigation = [
   { label: "Overview", icon: <HomeIcon />, active: true },

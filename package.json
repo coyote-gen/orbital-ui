@@ -10,8 +10,8 @@
     "typecheck": "tsc --noEmit"
   },
   "dependencies": {
-    "@orbital-ui/icons": "^0.1.0",
-    "@orbital-ui/react": "^0.1.0",
+    "@orbital-lab/icons": "^0.1.0",
+    "@orbital-lab/react": "^0.1.0",
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"

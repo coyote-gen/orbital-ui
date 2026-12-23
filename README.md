@@ -6,9 +6,6 @@
 
 **[Documentation](https://orbital-lab.cc/docs/introduction)** · [Components](https://orbital-lab.cc/docs/components) · [Screens](https://orbital-lab.cc/blocks) · [Studio](https://orbital-lab.cc/studio)
 
-> [!NOTE]
-> The packages are not on npm yet, so `npm install` does not work until the first release. You can already try every component on the [website](https://orbital-lab.cc).
-
 ## Start from this template
 
 Select **Use this template** at the top of this page, clone your new repository, and run:
@@ -38,19 +35,19 @@ The screens are yours to edit. They use sample data, and most take callbacks suc
 ORBITAL needs React 18 or 19 and has been built with Next.js, React Router, Astro, and Vite.
 
 ```bash
-npm install @orbital-ui/react
+npm install @orbital-lab/react
 ```
 
 Import the stylesheet once, at the root of the app:
 
 ```tsx
-import "@orbital-ui/react/styles.css";
+import "@orbital-lab/react/styles.css";
 ```
 
 Then use the components:
 
 ```tsx
-import { Button, Card, CardContent, CardHeader, CardTitle } from "@orbital-ui/react";
+import { Button, Card, CardContent, CardHeader, CardTitle } from "@orbital-lab/react";
 
 export function Invite() {
   return (
@@ -69,8 +66,8 @@ export function Invite() {
 The command line tool does the same setup, including Tailwind CSS, and can add single screens:
 
 ```bash
-npx @orbital-ui/cli init
-npx @orbital-ui/cli add dashboard
+npx @orbital-lab/cli init
+npx @orbital-lab/cli add dashboard
 ```
 
 ## Change the design
@@ -90,14 +87,14 @@ Set `data-orbital-theme="dark"` on any element for the dark theme. [Studio](http
 
 | Package | Contents |
 | --- | --- |
-| `@orbital-ui/react` | Styled components. Most apps only need this one. |
-| `@orbital-ui/primitives` | The same keyboard, focus, and ARIA behavior without styles |
-| `@orbital-ui/motion` | Enter, exit, and stagger animations |
-| `@orbital-ui/themes` | Design tokens, light and dark themes, Tailwind CSS integration |
-| `@orbital-ui/icons` | SVG icons |
-| `@orbital-ui/cli` | Setup, updates, and version checks |
+| `@orbital-lab/react` | Styled components. Most apps only need this one. |
+| `@orbital-lab/primitives` | The same keyboard, focus, and ARIA behavior without styles |
+| `@orbital-lab/motion` | Enter, exit, and stagger animations |
+| `@orbital-lab/themes` | Design tokens, light and dark themes, Tailwind CSS integration |
+| `@orbital-lab/icons` | SVG icons |
+| `@orbital-lab/cli` | Setup, updates, and version checks |
 
-All packages share one version. To move a project to a new release, run `npx @orbital-ui/cli@latest update`.
+All packages share one version. To move a project to a new release, run `npx @orbital-lab/cli@latest update`.
 
 ## How it differs from copy and paste
 

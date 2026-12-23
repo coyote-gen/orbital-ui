@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { MinusIcon, PlusIcon } from "@orbital-ui/icons";
+import { MinusIcon, PlusIcon } from "@orbital-lab/icons";
 import {
   Button,
   Card,
@@ -15,7 +15,7 @@ import {
   Input,
   RadioGroup,
   RadioGroupItem,
-} from "@orbital-ui/react";
+} from "@orbital-lab/react";
 
 export interface CheckoutLine {
   id: string;

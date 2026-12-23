@@ -20,7 +20,7 @@ body:
     id: version
     attributes:
       label: Package version
-      placeholder: "@orbital-ui/react 0.1.0"
+      placeholder: "@orbital-lab/react 0.1.0"
     validations:
       required: true
   - type: input

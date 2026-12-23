@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { GitHubIcon, GoogleIcon } from "@orbital-ui/icons";
+import { GitHubIcon, GoogleIcon } from "@orbital-lab/icons";
 import {
   Button,
   Card,
@@ -15,7 +15,7 @@ import {
   FormMessage,
   FormSubmit,
   Input,
-} from "@orbital-ui/react";
+} from "@orbital-lab/react";
 
 export interface LoginBlockProps {
   /** Send the credentials to your API. Return an error message, or nothing on success. */

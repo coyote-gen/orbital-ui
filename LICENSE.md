@@ -1,6 +1,6 @@
 # License
 
-Copyright (c) 2026 ORBITAL. All rights reserved.
+Copyright (c) 2026 coyote-gen. All rights reserved.
 
 This repository is not open source. It contains two things with different terms.
 
@@ -10,7 +10,7 @@ You may use, copy, and change it in any number of your own websites and applicat
 
 You may not sell or publish it as a template, theme, or component library, with or without changes.
 
-## The `@orbital-ui` packages
+## The `@orbital-lab` packages
 
 The packages that this code installs have their own license, which is included in each package as `LICENSE.md`. This repository does not contain their source code.
 

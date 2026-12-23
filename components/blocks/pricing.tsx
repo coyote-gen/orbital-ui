@@ -1,7 +1,7 @@
 "use client";
 
 import * as React from "react";
-import { CheckIcon } from "@orbital-ui/icons";
+import { CheckIcon } from "@orbital-lab/icons";
 import {
   Accordion,
   AccordionContent,
@@ -13,7 +13,7 @@ import {
   Card,
   ToggleGroup,
   ToggleGroupItem,
-} from "@orbital-ui/react";
+} from "@orbital-lab/react";
 
 export type BillingPeriod = "monthly" | "yearly";
 

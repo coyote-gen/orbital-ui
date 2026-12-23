@@ -1,6 +1,6 @@
 "use client";
 
-import { Button } from "@orbital-ui/react";
+import { Button } from "@orbital-lab/react";
 
 export function ThemeButton() {
   const toggle = () => {

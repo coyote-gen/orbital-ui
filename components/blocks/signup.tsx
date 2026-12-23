@@ -1,6 +1,6 @@
 "use client";
 
-import { CheckIcon } from "@orbital-ui/icons";
+import { CheckIcon } from "@orbital-lab/icons";
 import {
   Checkbox,
   Form,
@@ -10,7 +10,7 @@ import {
   Input,
   Progress,
   useFormState,
-} from "@orbital-ui/react";
+} from "@orbital-lab/react";
 
 export interface SignupValues {
   name: string;
